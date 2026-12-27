@@ -1,0 +1,7 @@
+{
+  "name": "farout",
+  "use-theme-colors": false,
+  "background-color": "#0f0908",
+  "foreground-color": "#e0ccae",
+  "palette": ["#0a0605", "#bf472c", "#a4896f", "#f2a766", "#d47d49", "#8a4b53", "#a67458", "#c4a98f", "#392d2b", "#df674c", "#a4895c", "#ff9e64", "#c69478", "#aa6b73", "#bc907b", "#f2ddbc"]
+}

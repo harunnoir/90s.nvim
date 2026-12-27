@@ -1,0 +1,16 @@
+[global]
+    frame_color = "#8a4b53"
+    separator_color = frame
+
+[urgency_low]
+    background = "#1f1311"
+    foreground = "#c4a98f"
+
+[urgency_normal]
+    background = "#1f1311"
+    foreground = "#e0ccae"
+
+[urgency_critical]
+    background = "#1f1311"
+    foreground = "#f2ddbc"
+    frame_color = "#df674c"

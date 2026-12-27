@@ -1,0 +1,14 @@
+name: Bug report
+description: Something looks or behaves wrong
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened, description: Include a screenshot for color problems. }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Neovim version and terminal }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Affected plugin and highlight group, description: "`:Inspect` shows the group under the cursor." }
+  - type: textarea
+    attributes: { label: Your farout setup, render: lua }

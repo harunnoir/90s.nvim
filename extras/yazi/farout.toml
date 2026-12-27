@@ -1,0 +1,10 @@
+[mgr]
+cwd = { fg = "#c69478" }
+find_keyword = { fg = "#ff9e64", bold = true }
+border_style = { fg = "#392d2b" }
+
+[status]
+perm_type = { fg = "#d47d49" }
+perm_read = { fg = "#f2a766" }
+perm_write = { fg = "#df674c" }
+perm_exec = { fg = "#a4896f" }

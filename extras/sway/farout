@@ -1,0 +1,6 @@
+# include this file from your sway config
+# class                  border      background  text      indicator   child_border
+client.focused           #d47d49   #d47d49   #0f0908   #f2a766    #d47d49
+client.focused_inactive  #392d2b #392d2b #e0ccae   #392d2b #392d2b
+client.unfocused         #291916  #1f1311  #a67458 #291916  #291916
+client.urgent            #df674c    #df674c    #0f0908   #df674c    #df674c

@@ -1,0 +1,51 @@
+*farout.txt*   A warm, dark, retro colorscheme for Neovim
+
+==============================================================================
+CONTENTS                                                     *farout-contents*
+
+  Usage ............... |farout-usage|
+  Options ............. |farout-options|
+  Commands ............ |farout-commands|
+  API ................. |farout-api|
+
+==============================================================================
+USAGE                                                  *farout* *farout-usage*
+>lua
+    require("farout").setup({}) -- optional
+    vim.cmd.colorscheme("farout")
+<
+==============================================================================
+OPTIONS                                                       *farout-options*
+
+transparent               boolean  no background color (default false)
+terminal_colors           boolean  set |terminal-config| colors (true)
+dim_inactive              boolean  darker inactive windows (false)
+hide_inactive_statusline  boolean  thin line instead (false)
+lualine_bold              boolean  bold lualine mode section (false)
+styles.comments           table    |nvim_set_hl()| attributes
+styles.keywords           table
+styles.functions          table
+styles.variables          table
+styles.sidebars           string   "dark", "normal" or "transparent"
+styles.floats             string   "dark", "normal" or "transparent"
+sidebars                  list     filetypes with the sidebar background
+plugins                   table    category = boolean
+on_colors                 function fun(colors)
+on_highlights             function fun(highlights, colors)
+
+==============================================================================
+COMMANDS                                            *farout-commands* *:Farout*
+
+:Farout palette          swatch window, <CR> or y yanks, q closes
+:Farout transparency     toggle the background
+:Farout extras [dir]     write app themes to [dir]
+
+==============================================================================
+API                                                               *farout-api*
+
+require("farout").setup({opts})       set options
+require("farout").load({opts})        apply the colorscheme
+require("farout").palette()           colors after on_colors
+require("farout").toggle_transparency()
+
+vim:tw=78:ts=8:ft=help:norl:

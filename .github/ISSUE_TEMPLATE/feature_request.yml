@@ -1,0 +1,7 @@
+name: Feature request
+description: Plugin support, an extra, or an option
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: { label: What would you like, description: Link the plugin or app. }
+    validations: { required: true }

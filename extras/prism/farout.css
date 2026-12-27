@@ -1,0 +1,10 @@
+code[class*="language-"], pre[class*="language-"] { color: #e0ccae; background: #0f0908; }
+.token.comment, .token.prolog, .token.doctype { color: #8f6455; font-style: italic; }
+.token.punctuation, .token.operator { color: #a67458; }
+.token.keyword, .token.atrule { color: #a47a7a; }
+.token.string, .token.char, .token.attr-value { color: #a4896f; }
+.token.number, .token.boolean, .token.constant { color: #ff9e64; }
+.token.function, .token.tag { color: #d47d49; }
+.token.class-name, .token.builtin { color: #bf472c; }
+.token.property, .token.attr-name { color: #c4a98f; }
+.token.regex { color: #bc907b; }
