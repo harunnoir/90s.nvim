@@ -21,7 +21,7 @@ function M.load(opts)
   end
   vim.o.termguicolors = true
   vim.o.background = "dark"
-  vim.g.colors_name = "farout"
+  vim.g.colors_name = "90s"
 
   for group, spec in pairs(highlights) do
     if type(spec) == "string" then

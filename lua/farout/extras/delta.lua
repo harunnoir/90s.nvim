@@ -1,7 +1,7 @@
 return {
   path = "delta/farout.gitconfig",
   template = [==[
-[delta "farout"]
+[delta "90s"]
     dark = true
     syntax-theme = farout
     minus-style = syntax "${diff_delete}"

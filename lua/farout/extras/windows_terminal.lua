@@ -2,7 +2,7 @@ return {
   path = "windows_terminal/farout.json",
   template = [==[
 {
-  "name": "farout",
+  "name": "90s",
   "background": "${base}",
   "foreground": "${fg}",
   "cursorColor": "${fg}",

@@ -1,4 +1,4 @@
--- The single farout palette. Every color in the plugin comes from here.
+-- The single 90s palette. Every color in the plugin comes from here.
 ---@class farout.Palette
 local palette = {
   none = "NONE",

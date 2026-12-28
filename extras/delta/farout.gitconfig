@@ -1,6 +1,6 @@
-[delta "farout"]
+[delta "90s"]
     dark = true
-    syntax-theme = farout
+    syntax-theme = 90s
     minus-style = syntax "#32150f"
     minus-emph-style = syntax "#66292f"
     plus-style = syntax "#2a2017"

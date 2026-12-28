@@ -2,7 +2,7 @@ return {
   path = "wezterm/farout.toml",
   template = [==[
 [metadata]
-name = "farout"
+name = "90s"
 
 [colors]
 foreground = "${fg}"

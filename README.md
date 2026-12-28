@@ -1,6 +1,6 @@
 # farout.nvim
 
-A warm, dark, retro colorscheme for Neovim. One theme, no variants.
+A warm, dark, 90s retro colorscheme for Neovim. One theme, no variants.
 Inspired by [fcpg/vim-farout](https://github.com/fcpg/vim-farout).
 
 ## Requirements
@@ -13,13 +13,13 @@ With [lazy.nvim](https://github.com/folke/lazy.nvim):
 
 ```lua
 {
-  "thallada/farout.nvim",
+  "thallada/90s.nvim",
   lazy = false,
   priority = 1000,
   opts = {},
   config = function(_, opts)
     require("farout").setup(opts)
-    vim.cmd.colorscheme("farout")
+    vim.cmd.colorscheme("90s")
   end,
 }
 ```
@@ -89,9 +89,9 @@ end
 Statusline themes:
 
 ```lua
-require("lualine").setup({ options = { theme = "farout" } })
-require("barbecue").setup({ theme = "farout" })
-vim.g.lightline = { colorscheme = "farout" }
+require("lualine").setup({ options = { theme = "90s" } })
+require("barbecue").setup({ theme = "90s" })
+vim.g.lightline = { colorscheme = "90s" }
 ```
 
 Use the colors elsewhere (heirline, your own groups):

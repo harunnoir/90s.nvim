@@ -2,7 +2,7 @@ return {
   path = "tilix/farout.json",
   template = [==[
 {
-  "name": "farout",
+  "name": "90s",
   "use-theme-colors": false,
   "background-color": "${base}",
   "foreground-color": "${fg}",
