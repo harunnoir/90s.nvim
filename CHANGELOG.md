@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+* Renamed the colorscheme from `farout` to `90s`
+
 ## 3.0.0
 
 ### Breaking

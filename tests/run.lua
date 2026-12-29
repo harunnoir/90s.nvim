@@ -1,14 +1,14 @@
 -- Run with: make test   (nvim --headless -u NONE -l tests/run.lua)
 vim.opt.runtimepath:prepend(".")
 
-local farout = require("farout")
-local theme = require("farout.theme")
-local config = require("farout.config")
-local util = require("farout.util")
+local nineties = require("90s")
+local theme = require("90s.theme")
+local config = require("90s.config")
+local util = require("90s.util")
 
 local function check(opts)
   config.setup(opts)
-  farout.load()
+  nineties.load()
   local hl, c = theme.build(config.options)
   for group, spec in pairs(hl) do
     if type(spec) == "string" then
@@ -33,13 +33,13 @@ for _, name in ipairs({ "fg", "comment", "orange", "amber", "sage", "mauve", "ro
 end
 
 config.setup({})
-local extras = require("farout.extras")
+local extras = require("90s.extras")
 for _, name in ipairs(extras.names) do
   assert(not extras.render(name):find("${", 1, true), name .. " has an unfilled placeholder")
 end
 
-for _, module in ipairs({ "lualine.themes.farout", "lightline.colorscheme.farout" }) do
+for _, module in ipairs({ "lualine.themes.90s", "lightline.colorscheme.90s" }) do
   assert(require(module).normal, module)
 end
 
-print("farout: all checks passed")
+print("90s: all checks passed")

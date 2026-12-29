@@ -1,0 +1,17 @@
+return {
+  path = "delta/90s.gitconfig",
+  template = [==[
+[delta "90s"]
+    dark = true
+    syntax-theme = 90s
+    minus-style = syntax "${diff_delete}"
+    minus-emph-style = syntax "${maroon}"
+    plus-style = syntax "${diff_add}"
+    plus-emph-style = syntax "${diff_text}"
+    line-numbers-minus-style = "${red}"
+    line-numbers-plus-style = "${khaki}"
+    line-numbers-zero-style = "${muted}"
+    file-style = bold "${orange}"
+    hunk-header-style = file line-number syntax
+]==],
+}

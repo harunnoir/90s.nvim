@@ -11,4 +11,4 @@ body:
   - type: input
     attributes: { label: Affected plugin and highlight group, description: "`:Inspect` shows the group under the cursor." }
   - type: textarea
-    attributes: { label: Your farout setup, render: lua }
+    attributes: { label: Your 90s setup, render: lua }

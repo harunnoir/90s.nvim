@@ -1,4 +1,4 @@
-# farout.nvim
+# 90s.nvim
 
 A warm, dark, 90s retro colorscheme for Neovim. One theme, no variants.
 Inspired by [fcpg/vim-farout](https://github.com/fcpg/vim-farout).
@@ -13,12 +13,12 @@ With [lazy.nvim](https://github.com/folke/lazy.nvim):
 
 ```lua
 {
-  "thallada/90s.nvim",
+  "harunnoir/90s.nvim",
   lazy = false,
   priority = 1000,
   opts = {},
   config = function(_, opts)
-    require("farout").setup(opts)
+    require("90s").setup(opts)
     vim.cmd.colorscheme("90s")
   end,
 }
@@ -29,7 +29,7 @@ With [lazy.nvim](https://github.com/folke/lazy.nvim):
 `setup()` is optional. These are the defaults:
 
 ```lua
-require("farout").setup({
+require("90s").setup({
   transparent = false,
   terminal_colors = true,
   dim_inactive = false,
@@ -64,10 +64,10 @@ end
 
 | Command | What it does |
 | --- | --- |
-| `:Farout palette` | Swatch window; `<CR>` or `y` yanks a color |
-| `:Farout transparency` | Toggle the transparent background |
-| `:Farout extras [dir]` | Write the app themes to a directory |
-| `:checkhealth farout` | Check your setup |
+| `:Nineties palette` | Swatch window; `<CR>` or `y` yanks a color |
+| `:Nineties transparency` | Toggle the transparent background |
+| `:Nineties extras [dir]` | Write the app themes to a directory |
+| `:checkhealth 90s` | Check your setup |
 
 ## Plugin support
 
@@ -97,7 +97,7 @@ vim.g.lightline = { colorscheme = "90s" }
 Use the colors elsewhere (heirline, your own groups):
 
 ```lua
-local c = require("farout").palette()
+local c = require("90s").palette()
 ```
 
 ## Extras
@@ -109,7 +109,7 @@ WezTerm, Windows Terminal, Xfce Terminal, Xresources, yazi, zathura, Zellij.
 ## Develop
 
 ```
-lua/farout/
+lua/90s/
   init.lua        setup, load, palette
   config.lua      options
   palette.lua     every color
@@ -117,7 +117,7 @@ lua/farout/
   theme.lua       assembles highlight groups
   terminal.lua    ANSI colors
   autocmds.lua    sidebars, statusline
-  preview.lua     :Farout palette
+  preview.lua     :Nineties palette
   health.lua      :checkhealth
   groups/         editor, syntax, treesitter, lsp, kinds, plugins/
   extras/         one template per app
@@ -128,10 +128,11 @@ To add a plugin, put its groups in the matching file under `groups/plugins/`.
 
 ## Upgrading
 
-- `farout-night`, `farout-storm`, `farout-moon` and `farout-day` are gone. Use `farout`.
+- The colorscheme was renamed from `farout` to `90s`. Use `:colorscheme 90s` and `require("90s")`.
+- `farout-night`, `farout-storm`, `farout-moon` and `farout-day` are gone. Use `90s`.
 - The `style`, `light_style`, `day_brightness` and `use_background` options are gone.
 - Color names changed (`blue` is now `orange`, `green1` is now `sand`, and so on). Update `on_colors` overrides
-  using `lua/farout/palette.lua`.
+  using `lua/90s/palette.lua`.
 
 ## License
 

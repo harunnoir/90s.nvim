@@ -1,0 +1,11 @@
+# 90s for tmux
+set -g mode-style "fg=#f2ddbc,bg=#4a2b23"
+set -g message-style "fg=#f2a766,bg=#1f1311"
+set -g message-command-style "fg=#f2a766,bg=#1f1311"
+set -g pane-border-style "fg=#291916"
+set -g pane-active-border-style "fg=#d47d49"
+set -g status-style "fg=#c4a98f,bg=#1f1311"
+set -g status-left "#[fg=#0f0908,bg=#d47d49,bold] #S #[default] "
+set -g status-right "#[fg=#a67458] %H:%M #[fg=#0f0908,bg=#c69478,bold] #h "
+setw -g window-status-format " #I:#W "
+setw -g window-status-current-format "#[fg=#f2a766,bg=#392d2b,bold] #I:#W "

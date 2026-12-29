@@ -1,0 +1,15 @@
+themes {
+    "90s" {
+        fg "#e0ccae"
+        bg "#392d2b"
+        black "#0f0908"
+        red "#bf472c"
+        green "#a4896f"
+        yellow "#f2a766"
+        blue "#d47d49"
+        magenta "#8a4b53"
+        cyan "#c69478"
+        white "#f2ddbc"
+        orange "#ff9e64"
+    }
+}

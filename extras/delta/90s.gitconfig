@@ -1,0 +1,12 @@
+[delta "90s"]
+    dark = true
+    syntax-theme = 90s
+    minus-style = syntax "#32150f"
+    minus-emph-style = syntax "#66292f"
+    plus-style = syntax "#2a2017"
+    plus-emph-style = syntax "#4e2e1d"
+    line-numbers-minus-style = "#bf472c"
+    line-numbers-plus-style = "#a4895c"
+    line-numbers-zero-style = "#6b4035"
+    file-style = bold "#d47d49"
+    hunk-header-style = file line-number syntax
